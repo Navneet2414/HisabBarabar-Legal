@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0c343a">
+    <meta name="description" content="Official HisabBarabar privacy, terms, and service information.">
+    <title>{{ page.title | default: "HisabBarabar" | escape }}</title>
+    <link rel="icon" type="image/png" href="{{ '/assets/images/hisabbarabar-icon.png' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="{{ '/' | relative_url }}">
+          <img src="{{ '/assets/images/hisabbarabar-icon.png' | relative_url }}" alt="">
+          <span class="brand-copy">
+            <strong>HisabBarabar</strong>
+            <span>Legal &amp; service information</span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="{{ '/privacy-policy/' | relative_url }}" {% if page.url == '/privacy-policy/' %}aria-current="page"{% endif %}>Privacy</a>
+          <a href="{{ '/terms-and-conditions/' | relative_url }}" {% if page.url == '/terms-and-conditions/' %}aria-current="page"{% endif %}>Terms</a>
+          <a href="{{ '/free-deployment/' | relative_url }}" {% if page.url == '/free-deployment/' %}aria-current="page"{% endif %}>Deployment</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content" class="page-shell">
+      <article class="content-panel">
+        {{ content }}
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>&copy; {{ "now" | date: "%Y" }} HisabBarabar</span>
+        <a href="mailto:navneetmpec@gmail.com">Contact support</a>
+      </div>
+    </footer>
+  </body>
+</html>

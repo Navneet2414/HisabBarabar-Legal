@@ -13,7 +13,7 @@ relying on them as final legal documents.
 
 ## GitHub Pages
 
-In **Settings → Pages**, choose **Deploy from a branch**, select `main` and
+In **Settings → Pages**, choose **Deploy from a branch**, select `navneet-privacy` and
 `/docs`, then save. Once the deployment succeeds, the legal pages will be
 available at:
 
