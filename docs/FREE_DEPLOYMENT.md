@@ -19,7 +19,7 @@ reliable availability or handling of sensitive financial records.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select the `main` branch and `/docs` folder, then save.
 5. Wait for the Pages deployment in the **Actions** tab. The site should be
-   available at `https://navneet2414.github.io/HisabBarabar-Legal/`.
+   available at `https://Navneet2414.github.io/HisabBarabar-Legal/`.
 6. Use the site's Privacy Policy and Terms links in app store listings and
    other public materials.
 

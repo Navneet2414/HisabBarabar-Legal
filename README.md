@@ -17,5 +17,5 @@ In **Settings → Pages**, choose **Deploy from a branch**, select `main` and
 `/docs`, then save. Once the deployment succeeds, the legal pages will be
 available at:
 
-- `https://navneet2414.github.io/HisabBarabar-Legal/privacy-policy/`
-- `https://navneet2414.github.io/HisabBarabar-Legal/terms-and-conditions/`
+- `https://Navneet2414.github.io/HisabBarabar-Legal/privacy-policy/`
+- `https://Navneet2414.github.io/HisabBarabar-Legal/terms-and-conditions/`

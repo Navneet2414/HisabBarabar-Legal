@@ -7,16 +7,15 @@ permalink: /privacy-policy/
 
 **Effective date: December 6, 2026**
 
-> **Before publishing:** Replace `[LEGAL OPERATOR NAME]` with the person or
-> legal entity operating HisabBarabar, confirm the practices below against the
-> production deployment, and obtain local legal review.
+> **Before publishing:** Confirm the practices below against the production
+> deployment and obtain local legal review.
 
 ## Who operates the app
 
-HisabBarabar is operated by **[LEGAL OPERATOR NAME]** ("we", "us", or "our").
+HisabBarabar is operated by **Navneet** ("we", "us", or "our").
 For privacy questions or requests, contact:
 
-- Email: [nyadav1243@gmail.com](mailto:nyadav1243@gmail.com)
+- Email: [navneetmpec@gmail.com](mailto:navneetmpec@gmail.com)
 - Phone: 6394832414
 
 ## Information we handle
@@ -125,5 +124,5 @@ so we can review the request.
 
 We may update this policy when the app or its data practices change. We will
 update the effective date when we publish a revision. Questions or requests:
-[nyadav1243@gmail.com](mailto:nyadav1243@gmail.com).
+[navneetmpec@gmail.com](mailto:navneetmpec@gmail.com).
 
