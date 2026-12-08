@@ -1,6 +1,6 @@
-# HisabBarabar Legal
+# HisabClear Legal
 
-Public legal and deployment documents for HisabBarabar. This repository is
+Public legal and deployment documents for HisabClear. This repository is
 separate from the app source so the app repository can remain private.
 
 - [Privacy Policy](docs/PRIVACY_POLICY.md)

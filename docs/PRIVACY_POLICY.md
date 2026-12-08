@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Privacy Policy - HisabBarabar
+title: Privacy Policy - HisabClear
 permalink: /privacy-policy/
 ---
 
-# HisabBarabar Privacy Policy
+# HisabClear Privacy Policy
 
 **Effective date: December 6, 2026**
 
@@ -13,7 +13,7 @@ permalink: /privacy-policy/
 
 ## Who operates the app
 
-HisabBarabar is operated by **Navneet** ("we", "us", or "our").
+HisabClear is operated by **Navneet** ("we", "us", or "our").
 For privacy questions or requests, contact:
 
 - Email: [navneetmpec@gmail.com](mailto:navneetmpec@gmail.com)
@@ -21,7 +21,7 @@ For privacy questions or requests, contact:
 
 ## Information we handle
 
-Depending on the features you use, HisabBarabar handles:
+Depending on the features you use, HisabClear handles:
 
 - **Account and profile information:** name, email address, optional phone
   number, profile image or avatar, avatar color, and preferred currency.
@@ -117,7 +117,7 @@ details above.
 
 ## Children
 
-HisabBarabar is a general expense-recording app and is not designed for
+HisabClear is a general expense-recording app and is not designed for
 children. If you believe a child has provided personal information, contact us
 so we can review the request.
 

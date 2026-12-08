@@ -1,13 +1,13 @@
 ---
 layout: default
-title: HisabBarabar
+title: HisabClear
 permalink: /
 ---
 
 <section class="home-intro">
   <p class="eyebrow">Official information</p>
-  <h1>HisabBarabar, clearly explained.</h1>
-  <p>Find the privacy, terms, and service information for the HisabBarabar expense-sharing app.</p>
+  <h1>HisabClear, clearly explained.</h1>
+  <p>Find the privacy, terms, and service information for the HisabClear expense-sharing app.</p>
 </section>
 
 <div class="resource-grid">
@@ -19,7 +19,7 @@ permalink: /
   <a class="resource-card" href="{{ '/terms-and-conditions/' | relative_url }}">
     <span class="resource-icon" aria-hidden="true">02</span>
     <strong>Terms and Conditions</strong>
-    <span>Read the terms for using HisabBarabar.</span>
+    <span>Read the terms for using HisabClear.</span>
   </a>
   <a class="resource-card" href="{{ '/free-deployment/' | relative_url }}">
     <span class="resource-icon" aria-hidden="true">03</span>

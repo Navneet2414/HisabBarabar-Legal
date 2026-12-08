@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Terms and Conditions - HisabBarabar
+title: Terms and Conditions - HisabClear
 permalink: /terms-and-conditions/
 ---
 
-# HisabBarabar Terms and Conditions
+# HisabClear Terms and Conditions
 
 **Effective date: December 6, 2026**
 
@@ -13,13 +13,13 @@ permalink: /terms-and-conditions/
 > offer the app.
 
 These Terms are an agreement between you and **Navneet**, the
-operator of HisabBarabar ("we", "us", or "our"). By creating an account or
+operator of HisabClear ("we", "us", or "our"). By creating an account or
 using the app, you agree to these Terms. If you do not agree, do not use the
 app.
 
 ## What the app does
 
-HisabBarabar helps users record personal and shared expenses, calculate
+HisabClear helps users record personal and shared expenses, calculate
 splits, track settlements, and organize groups. It is a record-keeping tool
 only. It is not a bank, payment processor, lender, investment service,
 accounting service, or provider of legal, tax, or financial advice. Payments

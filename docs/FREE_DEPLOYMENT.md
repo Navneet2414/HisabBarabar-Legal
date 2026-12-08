@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Free Deployment Guide - HisabBarabar
+title: Free Deployment Guide - HisabClear
 permalink: /free-deployment/
 ---
 
