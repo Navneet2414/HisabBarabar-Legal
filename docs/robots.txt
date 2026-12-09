@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://navneet2414.github.io/hisabclear-Legal/sitemap.xml

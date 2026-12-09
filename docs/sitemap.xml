@@ -1,0 +1,16 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for p in site.html_pages %}
+  {% unless p.url == '/404.html' or p.sitemap == false %}
+  <url>
+    <loc>https://navneet2414.github.io/hisabclear-Legal{{ p.url }}</loc>
+    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>{% if p.url == '/' %}1.0{% else %}0.8{% endif %}</priority>
+  </url>
+  {% endunless %}
+{% endfor %}
+</urlset>
