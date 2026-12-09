@@ -16,7 +16,7 @@ permalink: /privacy-policy/
 HisabClear is operated by **Navneet** ("we", "us", or "our").
 For privacy questions or requests, contact:
 
-- Email: [navneetmpec@gmail.com](mailto:navneetmpec@gmail.com)
+- Email: [nyadav1243@gmail.com](mailto:nyadav1243@gmail.com)
 - Phone: 6394832414
 
 ## Information we handle
@@ -125,5 +125,5 @@ so we can review the request.
 
 We may update this policy when the app or its data practices change. We will
 update the effective date when we publish a revision. Questions or requests:
-[navneetmpec@gmail.com](mailto:navneetmpec@gmail.com).
+[nyadav1243@gmail.com](mailto:nyadav1243@gmail.com).
 
