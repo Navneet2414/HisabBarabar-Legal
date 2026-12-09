@@ -80,7 +80,7 @@ availability or that the app will be error-free. Do not use the app as your
 only copy of important financial records.
 
 You may stop using the app at any time. The app currently has no self-service
-account-deletion control; contact [navneetmpec@gmail.com](mailto:navneetmpec@gmail.com)
+account-deletion control; contact [nyadav1243@gmail.com](mailto:nyadav1243@gmail.com)
 to request account-data deletion. We may suspend or terminate access for
 material violations of these Terms or where required by law.
 
@@ -104,5 +104,5 @@ protections that cannot be waived under applicable law.
 
 We may revise these Terms by publishing an updated version and effective date.
 Questions about these Terms can be sent to
-[navneetmpec@gmail.com](mailto:navneetmpec@gmail.com) or 6394832414.
+[nyadav1243@gmail.com](mailto:nyadav1243@gmail.com) or 6394832414.
 
