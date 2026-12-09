@@ -5,7 +5,6 @@ separate from the app source so the app repository can remain private.
 
 - [Privacy Policy](docs/PRIVACY_POLICY.md)
 - [Terms and Conditions](docs/TERMS_AND_CONDITIONS.md)
-- [Free deployment guide](docs/FREE_DEPLOYMENT.md)
 
 The Privacy Policy and Terms are draft documents. Replace the governing-law
 placeholder and verify the described practices before relying on them as

@@ -21,10 +21,5 @@ permalink: /
     <strong>Terms and Conditions</strong>
     <span>Read the terms for using HisabClear.</span>
   </a>
-  <a class="resource-card" href="{{ '/free-deployment/' | relative_url }}">
-    <span class="resource-icon" aria-hidden="true">03</span>
-    <strong>Deployment Guide</strong>
-    <span>Review the free-tier deployment steps and limitations.</span>
-  </a>
 </div>
 
